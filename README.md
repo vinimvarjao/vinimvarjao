@@ -1,45 +1,61 @@
-# Olá, eu sou o Vinícius! 👋
-
-## Product Engineer com Visão de Negócio
-
-<br>
-
-Sou um **Engenheiro de Produto** que atua na intersecção entre **tecnologia, experiência do usuário (UX) e estratégia de negócio**. Minha missão é construir produtos digitais que não apenas funcionam de forma impecável, mas que resolvem problemas reais e geram resultados mensuráveis.
-
-Com uma base sólida como Desenvolvedor Full-Stack e uma experiência profissional única em marketing de performance, eu conecto o código à estratégia, compreendendo a jornada do usuário desde a aquisição até a interação final com a interface.
-
-- 👨‍💻 Atualmente, estou focado em construir soluções robustas com **React, Next.js e Node.js**.
-- 💡 Apaixonado por arquitetura de software, Design Systems e por criar experiências de usuário intuitivas.
-- 📈 Buscando aplicar minha visão de produto para criar tecnologia que impacta diretamente os KPIs de negócio.
-- 📫 Você pode me contatar pelo e-mail: **<moraesvxp@gmail.com>** ou pelo [**LinkedIn**](https://www.linkedin.com/in/pwdbymoral/).
-
----
-
-## 🚀 Meus Principais Projetos
-
-Uma visão detalhada dos projetos que construí, destacando a arquitetura e as tecnologias aplicadas.
-
-| Projeto | Descrição | Destaques Técnicos | Stack Principal |
-| :--- | :--- | :--- | :--- |
-| 💸 **[Dindinho](https://github.com/pwdbymoral/dindinho)** | App de finanças (PWA) fullstack com foco em controle financeiro compartilhado. | `Monorepo (Yarn)` `Autenticação JWT` `APIs RESTful` `Schema Validation` | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![Turso](https://img.shields.io/badge/Turso-4FF8D2?style=for-the-badge&logo=sqlite&logoColor=black) |
-| 🎉 **[CheckFacil](https://github.com/ForjaCorp/checkFacil)** | Frontend de um PWA para gestão de eventos, com UI/UX intuitiva para organizadores e staff. | `PWA` `UI/UX com Shadcn/UI` `Formulários com Zod` `State Management` | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) |
-| 🛍️ **[Lojinho do Tatu](https://github.com/pwdbymoral/lojinho-do-tatu-nextjs)** <br><sub>[Ver Projeto](https://lojinhodotatu.vercel.app)</sub> | E-commerce fullstack com renderização no servidor e componentização para uma loja fictícia. | `Server-Side Rendering` `Componentização (Storybook)` `ORM Moderno` | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) |
-
----
-
-## 🛠️ Minha Stack Tecnológica
-
-| Categoria | Ferramentas |
-| :--- | :--- |
-| **Frontend** | ![React](https://img.shields.io/badge/react-%2320232A.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/next.js-%23000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-%233E67B1.svg?style=for-the-badge&logo=zod&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) |
-| **Banco de Dados** | ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Turso](https://img.shields.io/badge/Turso-%234FF8D2.svg?style=for-the-badge&logo=sqlite&logoColor=black) |
-| **DevOps & Ferramentas** | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![ESLint](https://img.shields.io/badge/eslint-3A33D1?style=for-the-badge&logo=eslint&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-1A2C34?style=for-the-badge&logo=prettier&logoColor=F7BA3E) ![Husky](https://img.shields.io/badge/Husky-white?style=for-the-badge&logo=husky&logoColor=black) |
-
----
-
 <div align="center">
-  <a href="https://github.com/pwdbymoral">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=pwdbymoral&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pwdbymoral&layout=compact&langs_count=7&theme=tokyonight" alt="Top Linguagens"/>
+
+<img src="assets/banner.svg" alt="Vinícius Varjão, Growth Engineer: software, paid media and automation" width="100%">
+
+**English** · [Português (Brasil)](README.pt-BR.md) · [Portfolio](https://vinimvarjao.forjacorp.com/en) · [Contact](https://vinimvarjao.forjacorp.com/en/bio) · [LinkedIn](https://www.linkedin.com/in/vinimvarjao/)
+
 </div>
+
+## Who I am
+
+I'm **Vinícius Varjão**, a **Growth Engineer** from Aracaju, Brazil. I run paid media on Meta Ads and build the software and automations that make the results measurable and repeatable: React and TypeScript products, n8n workflows, and integrations such as CRM sales sent back to Meta's Conversions API. I also publish open-source tools. I'm a co-founder of [ForjaCorp](https://github.com/ForjaCorp).
+
+## Results
+
+Real numbers from paid media accounts I ran. Clients are anonymized. [Details in the portfolio](https://vinimvarjao.forjacorp.com/en#work).
+
+| Result | Context |
+| :-- | :-- |
+| **23.41x** ROAS | Enrollment-based business, Nov 2026: R$ 30,372 in sales on R$ 1,297 spent on Meta |
+| **R$ 0.44** per new follower | Instagram profile, Oct 31 to Nov 29, 2026: 547 new followers on R$ 241.69 |
+| **26.6x** estimated return on ad spend | Internet provider, Nov 19 to Dec 2, 2026: 5 paid-traffic sales on R$ 1,052 (lifetime revenue is an estimate) |
+
+## Open source I maintain
+
+| Project | What it is | Links |
+| :-- | :-- | :-- |
+| **[Emberpick](https://github.com/pwdbymoral/emberpick)** | A free, ad-free replacement home screen for Amazon Fire TV with recommendations, where-to-watch and reversible debloat. No root. Java, GPL-3.0-or-later. | [Site](https://emberpick.forjacorp.com) · [Case study](https://vinimvarjao.forjacorp.com/en/projects/emberpick) · [Comparison](https://emberpick.forjacorp.com/compare/) |
+| **[Canivety](https://github.com/pwdbymoral/canivety)** | A modular utility toolbox for Linux in one GTK 4 and libadwaita window: phone as webcam, Bluetooth, DNS, power, backup. Every module starts off. Python, GPL-3.0. | [Site](https://canivety.forjacorp.com) · [Case study](https://vinimvarjao.forjacorp.com/en/projects/canivety) · [Comparison](https://canivety.forjacorp.com/compare/) |
+
+The comparison pages say where each project falls short and cite their sources.
+
+## Products and code
+
+- **Central Cria 6D**: internal platform of a marketing agency (client operations, content production, campaign analysis), co-built with a partner. Private repository, so there is a [case study with screenshots on synthetic data](https://vinimvarjao.forjacorp.com/en/projects/central-cria-6d).
+- **[CheckFacil](https://github.com/ForjaCorp/checkFacil)**: event check-in and guest-list PWA, React and TypeScript in a monorepo.
+- **[Dindinho](https://github.com/pwdbymoral/dindinho)**: personal finance PWA with shared expenses.
+- **[Chega de Briga](https://github.com/pwdbymoral/chega-de-briga)**: PWA for shared household tasks and shopping.
+- **[Portfolio](https://github.com/pwdbymoral/vinimvarjao-portfolio)**: bilingual React 19 site, built test-first, with static prerendering for crawlers.
+
+## Automations (n8n)
+
+Built for client accounts, so described by what they do: Meta Lead Ads to WhatsApp and a spreadsheet; CRM sales to Meta's Conversions API with SHA-256-hashed customer data; daily traffic alerts on WhatsApp; ad creation from a webhook; self-monitoring with error alerts.
+
+## Stack
+
+- **Product:** React, TypeScript, Vite, Next.js, Tailwind, Node.js, Supabase, Prisma, Playwright, Vitest
+- **Open source:** Java (Android), Python (GTK 4, libadwaita)
+- **Growth:** Meta Ads and Conversions API, Google Ads, GA4 and GTM, n8n, WhatsApp automation
+- **Ops:** Docker, nginx, Coolify, GitHub Actions
+
+## Questions people ask
+
+**What does a Growth Engineer do?** Here it means one person covering the campaign and the code: running paid media, then building the tracking, integrations and tools that show whether it worked.
+
+**Is Vinícius available for work?** For selected projects and recurring contracts. The [contact page](https://vinimvarjao.forjacorp.com/en/bio) is the fastest way to start.
+
+**Where is the proof?** Campaign numbers are in the table above, and the code is public in [Emberpick](https://github.com/pwdbymoral/emberpick), [Canivety](https://github.com/pwdbymoral/canivety) and this account's other repositories.
+
+## Contact
+
+[Contact page](https://vinimvarjao.forjacorp.com/en/bio) · [LinkedIn](https://www.linkedin.com/in/vinimvarjao/) · [Instagram](https://www.instagram.com/vinimvarjao/) · [X](https://x.com/vinimvarjao)

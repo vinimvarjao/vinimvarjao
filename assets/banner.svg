@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-labelledby="t d">
+  <title id="t">Vinícius Varjão, Growth Engineer</title>
+  <desc id="d">Software, paid media and automation. Open-source projects Emberpick and Canivety.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0f2e"/>
+      <stop offset="1" stop-color="#0b0716"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#f97316" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#dots)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1279" height="339" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+
+  <g font-family="'Host Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+    <text x="72" y="92" font-size="20" font-weight="700" letter-spacing="4" fill="#fb923c">GROWTH ENGINEER</text>
+    <text x="72" y="170" font-size="76" font-weight="800" letter-spacing="-2" fill="#ffffff">Vinícius Varjão</text>
+    <rect x="72" y="196" width="120" height="6" rx="3" fill="url(#bar)"/>
+    <text x="72" y="248" font-size="28" font-weight="500" fill="#e9e3f5">Software, paid media and automation,</text>
+    <text x="72" y="284" font-size="28" font-weight="500" fill="#e9e3f5">built to make growth measurable.</text>
+
+    <g transform="translate(900 78)">
+      <rect width="308" height="62" rx="14" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="22" y="40" font-size="22" font-weight="700" fill="#ffffff">Meta Ads · n8n</text>
+      <rect y="78" width="308" height="62" rx="14" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="22" y="118" font-size="22" font-weight="700" fill="#ffffff">React · TypeScript</text>
+      <rect y="156" width="308" height="62" rx="14" fill="#f97316" fill-opacity="0.16" stroke="#f97316" stroke-opacity="0.55"/>
+      <text x="22" y="196" font-size="22" font-weight="700" fill="#fdba74">Emberpick · Canivety</text>
+    </g>
+  </g>
+</svg>
