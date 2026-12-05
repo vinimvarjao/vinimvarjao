@@ -24,8 +24,8 @@ Números reais de contas de mídia paga que operei. Os clientes são anonimizado
 
 | Projeto | O que é | Links |
 | :-- | :-- | :-- |
-| **[Emberpick](https://github.com/pwdbymoral/emberpick)** | Tela inicial gratuita e sem anúncios para Amazon Fire TV, com recomendações, onde assistir e debloat reversível. Sem root. Java, GPL-3.0-or-later. | [Site](https://emberpick.forjacorp.com/pt-br/) · [Estudo de caso](https://vinimvarjao.forjacorp.com/pt/projects/emberpick) · [Comparação](https://emberpick.forjacorp.com/pt-br/comparar/) |
-| **[Canivety](https://github.com/pwdbymoral/canivety)** | Caixa de ferramentas modular para Linux numa janela GTK 4 e libadwaita: celular como webcam, Bluetooth, DNS, energia, backup. Todo módulo começa desligado. Python, GPL-3.0. | [Site](https://canivety.forjacorp.com/pt-br/) · [Estudo de caso](https://vinimvarjao.forjacorp.com/pt/projects/canivety) · [Comparação](https://canivety.forjacorp.com/pt-br/comparar/) |
+| **[Emberpick](https://github.com/vinimvarjao/emberpick)** | Tela inicial gratuita e sem anúncios para Amazon Fire TV, com recomendações, onde assistir e debloat reversível. Sem root. Java, GPL-3.0-or-later. | [Site](https://emberpick.forjacorp.com/pt-br/) · [Estudo de caso](https://vinimvarjao.forjacorp.com/pt/projects/emberpick) · [Comparação](https://emberpick.forjacorp.com/pt-br/comparar/) |
+| **[Canivety](https://github.com/vinimvarjao/canivety)** | Caixa de ferramentas modular para Linux numa janela GTK 4 e libadwaita: celular como webcam, Bluetooth, DNS, energia, backup. Todo módulo começa desligado. Python, GPL-3.0. | [Site](https://canivety.forjacorp.com/pt-br/) · [Estudo de caso](https://vinimvarjao.forjacorp.com/pt/projects/canivety) · [Comparação](https://canivety.forjacorp.com/pt-br/comparar/) |
 
 As páginas de comparação dizem onde cada projeto fica devendo e citam as fontes.
 
@@ -33,9 +33,9 @@ As páginas de comparação dizem onde cada projeto fica devendo e citam as font
 
 - **Central Cria 6D**: plataforma interna de uma agência de marketing (operação de clientes, produção de conteúdo, análise de campanhas), feita em parceria. Repositório privado, então há um [estudo de caso com telas em dados sintéticos](https://vinimvarjao.forjacorp.com/pt/projects/central-cria-6d).
 - **[CheckFacil](https://github.com/ForjaCorp/checkFacil)**: PWA de check-in e lista de convidados de eventos, React e TypeScript em monorepo.
-- **[Dindinho](https://github.com/pwdbymoral/dindinho)**: PWA de finanças pessoais com despesas compartilhadas.
-- **[Chega de Briga](https://github.com/pwdbymoral/chega-de-briga)**: PWA para tarefas e compras compartilhadas da casa.
-- **[Portfólio](https://github.com/pwdbymoral/vinimvarjao-portfolio)**: site bilíngue em React 19, feito com testes primeiro e pré-renderizado para os buscadores.
+- **[Dindinho](https://github.com/vinimvarjao/dindinho)**: PWA de finanças pessoais com despesas compartilhadas.
+- **[Chega de Briga](https://github.com/vinimvarjao/chega-de-briga)**: PWA para tarefas e compras compartilhadas da casa.
+- **[Portfólio](https://github.com/vinimvarjao/vinimvarjao-portfolio)**: site bilíngue em React 19, feito com testes primeiro e pré-renderizado para os buscadores.
 
 ## Automações (n8n)
 
@@ -54,7 +54,7 @@ Feitas para contas de clientes, então descritas pelo que fazem: Lead Ads da Met
 
 **O Vinícius está disponível para trabalhar?** Para projetos selecionados e contratos recorrentes. A [página de contato](https://vinimvarjao.forjacorp.com/pt/bio) é o caminho mais rápido.
 
-**Onde está a prova?** Os números de campanha estão na tabela acima, e o código é público no [Emberpick](https://github.com/pwdbymoral/emberpick), no [Canivety](https://github.com/pwdbymoral/canivety) e nos outros repositórios desta conta.
+**Onde está a prova?** Os números de campanha estão na tabela acima, e o código é público no [Emberpick](https://github.com/vinimvarjao/emberpick), no [Canivety](https://github.com/vinimvarjao/canivety) e nos outros repositórios desta conta.
 
 ## Contato
 

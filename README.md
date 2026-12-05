@@ -24,8 +24,8 @@ Real numbers from paid media accounts I ran. Clients are anonymized. [Details in
 
 | Project | What it is | Links |
 | :-- | :-- | :-- |
-| **[Emberpick](https://github.com/pwdbymoral/emberpick)** | A free, ad-free replacement home screen for Amazon Fire TV with recommendations, where-to-watch and reversible debloat. No root. Java, GPL-3.0-or-later. | [Site](https://emberpick.forjacorp.com) · [Case study](https://vinimvarjao.forjacorp.com/en/projects/emberpick) · [Comparison](https://emberpick.forjacorp.com/compare/) |
-| **[Canivety](https://github.com/pwdbymoral/canivety)** | A modular utility toolbox for Linux in one GTK 4 and libadwaita window: phone as webcam, Bluetooth, DNS, power, backup. Every module starts off. Python, GPL-3.0. | [Site](https://canivety.forjacorp.com) · [Case study](https://vinimvarjao.forjacorp.com/en/projects/canivety) · [Comparison](https://canivety.forjacorp.com/compare/) |
+| **[Emberpick](https://github.com/vinimvarjao/emberpick)** | A free, ad-free replacement home screen for Amazon Fire TV with recommendations, where-to-watch and reversible debloat. No root. Java, GPL-3.0-or-later. | [Site](https://emberpick.forjacorp.com) · [Case study](https://vinimvarjao.forjacorp.com/en/projects/emberpick) · [Comparison](https://emberpick.forjacorp.com/compare/) |
+| **[Canivety](https://github.com/vinimvarjao/canivety)** | A modular utility toolbox for Linux in one GTK 4 and libadwaita window: phone as webcam, Bluetooth, DNS, power, backup. Every module starts off. Python, GPL-3.0. | [Site](https://canivety.forjacorp.com) · [Case study](https://vinimvarjao.forjacorp.com/en/projects/canivety) · [Comparison](https://canivety.forjacorp.com/compare/) |
 
 The comparison pages say where each project falls short and cite their sources.
 
@@ -33,9 +33,9 @@ The comparison pages say where each project falls short and cite their sources.
 
 - **Central Cria 6D**: internal platform of a marketing agency (client operations, content production, campaign analysis), co-built with a partner. Private repository, so there is a [case study with screenshots on synthetic data](https://vinimvarjao.forjacorp.com/en/projects/central-cria-6d).
 - **[CheckFacil](https://github.com/ForjaCorp/checkFacil)**: event check-in and guest-list PWA, React and TypeScript in a monorepo.
-- **[Dindinho](https://github.com/pwdbymoral/dindinho)**: personal finance PWA with shared expenses.
-- **[Chega de Briga](https://github.com/pwdbymoral/chega-de-briga)**: PWA for shared household tasks and shopping.
-- **[Portfolio](https://github.com/pwdbymoral/vinimvarjao-portfolio)**: bilingual React 19 site, built test-first, with static prerendering for crawlers.
+- **[Dindinho](https://github.com/vinimvarjao/dindinho)**: personal finance PWA with shared expenses.
+- **[Chega de Briga](https://github.com/vinimvarjao/chega-de-briga)**: PWA for shared household tasks and shopping.
+- **[Portfolio](https://github.com/vinimvarjao/vinimvarjao-portfolio)**: bilingual React 19 site, built test-first, with static prerendering for crawlers.
 
 ## Automations (n8n)
 
@@ -54,7 +54,7 @@ Built for client accounts, so described by what they do: Meta Lead Ads to WhatsA
 
 **Is Vinícius available for work?** For selected projects and recurring contracts. The [contact page](https://vinimvarjao.forjacorp.com/en/bio) is the fastest way to start.
 
-**Where is the proof?** Campaign numbers are in the table above, and the code is public in [Emberpick](https://github.com/pwdbymoral/emberpick), [Canivety](https://github.com/pwdbymoral/canivety) and this account's other repositories.
+**Where is the proof?** Campaign numbers are in the table above, and the code is public in [Emberpick](https://github.com/vinimvarjao/emberpick), [Canivety](https://github.com/vinimvarjao/canivety) and this account's other repositories.
 
 ## Contact
 
