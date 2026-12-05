@@ -33,7 +33,7 @@ The comparison pages say where each project falls short and cite their sources.
 
 - **Central Cria 6D**: internal platform of a marketing agency (client operations, content production, campaign analysis), co-built with a partner. Private repository, so there is a [case study with screenshots on synthetic data](https://vinimvarjao.forjacorp.com/en/projects/central-cria-6d).
 - **[CheckFacil](https://github.com/ForjaCorp/checkFacil)**: event check-in and guest-list PWA, React and TypeScript in a monorepo.
-- **[Dindinho](https://github.com/vinimvarjao/dindinho)**: personal finance PWA with shared expenses.
+- **[Dindinho](https://github.com/ForjaCorp/dindinho)**: personal and family finance PWA with shared wallets and invites, Angular, Fastify and Prisma.
 - **[Chega de Briga](https://github.com/vinimvarjao/chega-de-briga)**: PWA for shared household tasks and shopping.
 - **[Portfolio](https://github.com/vinimvarjao/vinimvarjao-portfolio)**: bilingual React 19 site, built test-first, with static prerendering for crawlers.
 
