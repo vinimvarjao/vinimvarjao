@@ -10,6 +10,14 @@
 
 I'm **Vinícius Varjão**, a **Growth Engineer** from Aracaju, Brazil. I run paid media on Meta Ads and build the software and automations that make the results measurable and repeatable: React and TypeScript products, n8n workflows, and integrations such as CRM sales sent back to Meta's Conversions API. I also publish open-source tools. I'm a co-founder of [ForjaCorp](https://github.com/ForjaCorp).
 
+## Featured: Linyo
+
+<a href="https://app.linyo.forjacorp.com"><img src="assets/linyo-inbox.webp" alt="Linyo's shared inbox with a WhatsApp conversation, on made-up data" width="100%"></a>
+
+**Linyo** is a CRM for small businesses that sell through WhatsApp: shared inbox, kanban pipeline, contacts, tasks, reports and no-code automations. Next.js, NestJS, BullMQ, Prisma and PostgreSQL in a Turborepo monorepo. Open source, AGPL-3.0; the interface is in Brazilian Portuguese.
+
+[Site](https://app.linyo.forjacorp.com) · [Code](https://github.com/ForjaCorp/linyo-crm)
+
 ## Results
 
 Real numbers from paid media accounts I ran. Clients are anonymized. [Details in the portfolio](https://vinimvarjao.forjacorp.com/en#work).
