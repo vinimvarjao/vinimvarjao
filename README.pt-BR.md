@@ -10,6 +10,14 @@
 
 Sou **Vinícius Varjão**, **Growth Engineer** de Aracaju (SE). Faço tráfego pago no Meta Ads e construo o software e as automações que deixam o resultado mensurável e repetível: produtos em React e TypeScript, fluxos no n8n e integrações como o envio das vendas do CRM para a API de Conversões da Meta. Também publico ferramentas open source. Sou cofundador da [ForjaCorp](https://github.com/ForjaCorp).
 
+## Em destaque: Linyo
+
+<a href="https://app.linyo.forjacorp.com"><img src="assets/linyo-inbox.webp" alt="Caixa de entrada compartilhada do Linyo com uma conversa de WhatsApp, em dados fictícios" width="100%"></a>
+
+**Linyo** é um CRM para pequenas empresas que vendem pelo WhatsApp: inbox compartilhado, funil kanban, contatos, tarefas, relatórios e automações sem código. Next.js, NestJS, BullMQ, Prisma e PostgreSQL num monorepo Turborepo. Código aberto, AGPL-3.0.
+
+[Site](https://app.linyo.forjacorp.com) · [Código](https://github.com/ForjaCorp/linyo-crm)
+
 ## Resultados
 
 Números reais de contas de mídia paga que operei. Os clientes são anonimizados. [Detalhes no portfólio](https://vinimvarjao.forjacorp.com/pt#work).
