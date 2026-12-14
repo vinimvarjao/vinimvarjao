@@ -32,10 +32,11 @@ Números reais de contas de mídia paga que operei. Os clientes são anonimizado
 
 | Projeto | O que é | Links |
 | :-- | :-- | :-- |
+| **[Geodo](https://github.com/vinimvarjao/geodo)** | Companheiro de leitura que transforma conhecimento em hábito: leitor de e-books, escrever ou falar o que aprendeu, repetição espaçada e sequência de dias. Web e Android, dá para hospedar você mesmo. TypeScript, GPL-3.0-or-later. | [Site](https://geodo.forjacorp.com/pt-br/) · [App web](https://geodo-app.forjacorp.com) · [APK Android](https://github.com/vinimvarjao/geodo/releases/latest) |
 | **[Emberpick](https://github.com/vinimvarjao/emberpick)** | Tela inicial gratuita e sem anúncios para Amazon Fire TV, com recomendações, onde assistir e debloat reversível. Sem root. Java, GPL-3.0-or-later. | [Site](https://emberpick.forjacorp.com/pt-br/) · [Estudo de caso](https://vinimvarjao.forjacorp.com/pt/projects/emberpick) · [Comparação](https://emberpick.forjacorp.com/pt-br/comparar/) |
 | **[Canivety](https://github.com/vinimvarjao/canivety)** | Caixa de ferramentas modular para Linux numa janela GTK 4 e libadwaita: celular como webcam, Bluetooth, DNS, energia, backup. Todo módulo começa desligado. Python, GPL-3.0. | [Site](https://canivety.forjacorp.com/pt-br/) · [Estudo de caso](https://vinimvarjao.forjacorp.com/pt/projects/canivety) · [Comparação](https://canivety.forjacorp.com/pt-br/comparar/) |
 
-As páginas de comparação dizem onde cada projeto fica devendo e citam as fontes.
+As páginas de comparação do Emberpick e do Canivety dizem onde cada projeto fica devendo e citam as fontes.
 
 ## Produtos e código
 
@@ -62,7 +63,7 @@ Feitas para contas de clientes, então descritas pelo que fazem: Lead Ads da Met
 
 **O Vinícius está disponível para trabalhar?** Para projetos selecionados e contratos recorrentes. A [página de contato](https://vinimvarjao.forjacorp.com/pt/bio) é o caminho mais rápido.
 
-**Onde está a prova?** Os números de campanha estão na tabela acima, e o código é público no [Emberpick](https://github.com/vinimvarjao/emberpick), no [Canivety](https://github.com/vinimvarjao/canivety) e nos outros repositórios desta conta.
+**Onde está a prova?** Os números de campanha estão na tabela acima, e o código é público no [Geodo](https://github.com/vinimvarjao/geodo), no [Emberpick](https://github.com/vinimvarjao/emberpick), no [Canivety](https://github.com/vinimvarjao/canivety) e nos outros repositórios desta conta.
 
 ## Contato
 
